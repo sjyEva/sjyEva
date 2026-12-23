@@ -1,16 +1,17 @@
-## Hi there 👋
+Hi, I'm Eva 👋
+AI Agents · Multimodal Learning · Backend Engineering
 
-<!--
-**sjyEva/sjyEva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Undergraduate student at Shenzhen University.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Interested in building and evaluating intelligent systems for real-world applications.
+🔬 Research Interests
+- Large Language Models & AI Agents
+- Agent Evaluation & Benchmarking
+- Computer Vision
+- AI for Education
+🚀 Featured Projects
+Project	Role	Technologies
+🎓 EduCube	Core Developer	Next.js, PostgreSQL, FastAPI, LangGraph
+📊 OfficeBenchmark	Research & Development	Python, LLMs, Office Automation
+🏫 CampusAI	Backend Developer	Java, Spring Boot, RAG, PostgreSQL
+👁️ Computer Vision	Independent Projects	PyTorch, YOLO, Semantic Segmentation
